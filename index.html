@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Ubuntu:ital,wght@0,300;0,400;0,500;0,700;1,300;1,400;1,500;1,700&display=swap"
+      rel="stylesheet" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" />
+    <link rel="stylesheet" href="main-style.css" />
+    <title>multi-form</title>
+  </head>
+  <body>
+    <main>
+      <section class="container">
+        <aside>
+          <div class="side-steps">
+            <div class="step">
+              <span class="number">1</span>
+              <div class="info">
+                <h2>step 1</h2>
+                <p>your info</p>
+              </div>
+            </div>
+            <div class="step">
+              <span class="number">2</span>
+              <div class="info">
+                <h2>step 2</h2>
+                <p>select plan</p>
+              </div>
+            </div>
+            <div class="step">
+              <span class="number">3</span>
+              <div class="info">
+                <h2>step 3</h2>
+                <p>add-ons</p>
+              </div>
+            </div>
+            <div class="step">
+              <span class="number">4</span>
+              <div class="info">
+                <h2>step 4</h2>
+                <p>summary</p>
+              </div>
+            </div>
+          </div>
+        </aside>
+
+        <section class="form-container">
+          <form action="" id="form">
+            <section class="step-one active steps">
+              <div class="guidelines">
+                <h1>personal info</h1>
+                <p>please provide your name, E-mail and phone number.</p>
+              </div>
+              <div class="main-form">
+                <label for="text-input">Name</label>
+                <input type="text" id="text-input" required />
+                <label for="email-input">E-mail address</label>
+                <input type="email" id="email-input" required />
+                <label for="number-iput">phone number</label>
+                <input type="number" id="number-iput" required />
+              </div>
+            </section>
+            <section class="step-two steps">
+              <div class="guidelines">
+                <h1>select your plan</h1>
+                <p>you have the option of monthly or yearly billing</p>
+              </div>
+              <div>
+                <div class="main-form box-container">
+                  <label class="box">
+                    <input type="radio" value="arcade" name="plan" required />
+                    <img src="icon-arcade.svg" alt=" arcade plan" />
+                    <div class="info">
+                      <p>arcade</p>
+                      <span class="price" data-base="9">$9/mo</span>
+                    </div>
+                  </label>
+                  <label class="box">
+                    <input type="radio" value="advanced" name="plan" />
+                    <img src="icon-advanced.svg" alt="advanced plan" />
+                    <div class="info">
+                      <p>advanced</p>
+                      <span class="price" data-base="12">$12/mo</span>
+                    </div>
+                  </label>
+                  <label class="box">
+                    <input type="radio" value="pro" name="plan" />
+                    <img src="icon-pro.svg" alt=" pro plan" />
+                    <div class="info">
+                      <p>pro</p>
+                      <span class="price" data-base="15">$15/mo</span>
+                    </div>
+                  </label>
+                </div>
+
+                <div class="plan">
+                  <span>monthly</span>
+                  <label for="toggle-plan" class="switch">
+                    <input type="checkbox" id="toggle-plan" />
+                    <span class="sidebar" id="slider-span"></span>
+                  </label>
+                  <span>yearly</span>
+                </div>
+              </div>
+            </section>
+            <section class="step-three steps">
+              <div class="guidelines">
+                <h1>pick add-ons</h1>
+                <p>add-ons help you enhance your gaming experience</p>
+              </div>
+              <div class="main-form add-ons">
+                <label>
+                  <input
+                    type="checkbox"
+                    name="addons"
+                    value="online services" />
+                  <div class="info">
+                    <h2>online services</h2>
+                    <p>access to multiplayer games</p>
+                  </div>
+                  <span class="extra" data-extra="1">+$1/mo</span>
+                </label>
+                <label>
+                  <input type="checkbox" name="addons" value="larger storage" />
+                  <div class="info">
+                    <h2>larger storage</h2>
+                    <p>extra 11tb of cloud save</p>
+                  </div>
+                  <span class="extra" data-extra="2">+$2/mo</span>
+                </label>
+                <label>
+                  <input
+                    type="checkbox"
+                    name="addons"
+                    value="customizable profile" />
+                  <div class="info">
+                    <h2>customizable profile</h2>
+                    <p>customize theme on your profile</p>
+                  </div>
+                  <span class="extra" data-extra="2">+$2/mo</span>
+                </label>
+              </div>
+            </section>
+            <section class="step-four steps">
+              <div class="guidelines">
+                <h1>finishing up</h1>
+                <p>double check every thing before confirming</p>
+              </div>
+              <div class="the-summary"></div>
+            </section>
+            <section class="step-five steps">
+              <div class="thanks">
+                <img src="icon-thank-you.svg" alt="" />
+                <div class="text">
+                  <h2>thank you</h2>
+                  <p>
+                    thank you for confirming your subscription!,we hope you have
+                    fun using our platform.if you ever need support,please feel
+                    free to email us at support@programming
+                  </p>
+                </div>
+              </div>
+            </section>
+          </form>
+          <div class="buttons">
+            <button class="go-back" id="go-back">go back</button>
+            <button class="form-btn" id="step-btn" type="submit">
+              next step
+            </button>
+          </div>
+        </section>
+      </section>
+    </main>
+    <script src="main-script.js"></script>
+  </body>
+</html>
